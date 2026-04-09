@@ -1,0 +1,79 @@
+body {
+    background-color: #dccdc3;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh; /* Asegura que el color cubra toda la altura de la pantalla */
+}
+
+.logo {
+    /* Esto es lo más importante: limita el tamaño */
+    height: 60px; 
+    width: auto; /* Mantiene la proporción para que no se vea estirado */
+    
+    /* Opcional: un poco de espacio alrededor */
+    margin-right: 15px; 
+}
+
+/* Para que el header se vea ordenado y centrado */
+.nav-container {
+    display: flex;
+    align-items: center; /* Centra verticalmente el logo y los links */
+    justify-content: space-between; /* Manda el logo a la izquierda y el menú a la derecha */
+
+}
+
+.footer {
+  background: #ba7f57;
+  color: #45617d;
+  text-align: center;
+  padding: 20px 00;
+   margin-top: 100%; 
+}
+
+.nav-container {
+    background: #ba7d57;
+    color: #45617d;
+    padding: 20px ;
+}
+.div {
+    background: #ba7d57;
+    color: #45617d;
+    text-align: center;
+    padding: 20px 00;
+}
+----------------------------------
+/* 1. ASEGURAR QUE EL DORSO SEA UN CONTENEDOR LIMPIO */
+.card-dorso {
+    display: flex;
+    flex-direction: column; /* Apila imagen y texto verticalmente */
+    justify-content: center; /* Centra el bloque entero verticalmente */
+    align-items: center;     /* Centra el bloque entero horizontalmente */
+    padding: 15px;
+    box-sizing: border-box; /* Mantiene el tamaño del cuadrado bajo control */
+    background-color: #fff;  /* Fondo blanco para que resalten los productos */
+    border-radius: 15px;     /* Bordes suaves */
+}
+
+/* 2. LA SOLUCIÓN: Ajustar la imagen ENTERA sin recortar */
+.card-dorso img {
+    /* Definimos el espacio MÁXIMO que puede ocupar la foto */
+    width: 100%;          /* Ancho máximo: el total del cuadrado */
+    height: 180px;        /* Altura máxima fija para todas por igual */
+    
+    /* EL CAMBIO CLAVE: */
+    object-fit: contain;  /* Muestra la imagen ENTERA, ajustándola al espacio sin recortar */
+    object-position: center; /* Centra la foto si sobra espacio a los lados o arriba */
+    
+    /* Estética */
+    margin-bottom: 10px;  /* Separa la foto del texto (H3) */
+}
+
+/* 3. Ajustar el texto para que no empuje el diseño */
+.card-dorso h3 {
+    font-size: 1.1rem;    /* Tamaño de letra manejable */
+    margin: 0;
+    text-align: center;
+    line-height: 1.2;     /* Espaciado entre líneas del texto */
+    color: #333;          /* Color de texto oscuro para que se lea bien */
+}
+
